@@ -28,19 +28,10 @@
         <section>
             <h2>Checkout Summary</h2>
             <div class="checkout-lista">
-            <div class="checkout-item">
-                    <img src="assets/imagenes/1143900181.avif" alt="Product 1">
-                    <h3>Teclado Mecanico</h3>
-                    <p>$19.99</p>
-                </div>
-                <div class="checkout-item">
-                    <img src="assets/imagenes/100004460.jpg_20250613205717827876.webp" alt="Product 2">
-                    <h3>Aspiradora3000</h3>
-                    <p>$29.99</p>
-                </div>
-                </div>
-            <form class="checkout-confirmation"method="POST">
-                <p>Total: $49.98</p>
+                <!-- Los productos se cargarán dinámicamente aquí -->
+            </div>
+            <form class="checkout-confirmation" method="POST">
+                <p>Total: <span id="checkout-total"></span></p>
                 <label for="name">Name:</label>
                 <input type="text" id="name" name="name" required>
 
@@ -69,4 +60,5 @@
         </div>
     </footer>
 </body>
+<script type="module" src="js/main.js"></script>
 </html>

@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Teclado Mecanico",
+    "price": 19.99,
+    "image": "assets/imagenes/1143900181.avif",
+    "category": "featured",
+    "description": "Teclado mecánico de alta calidad"
+  },
+  {
+    "id": 2,
+    "name": "Aspiradora3000",
+    "price": 29.99,
+    "image": "assets/imagenes/100004460.jpg_20250613205717827876.webp",
+    "category": "featured",
+    "description": "Aspiradora potente y eficiente"
+  },
+  {
+    "id": 3,
+    "name": "Perro Maricon",
+    "price": 19.99,
+    "image": "assets/imagenes/D_NQ_NP_842625-CBT79792609085_102024-O-perro-de-juguete-que-camina-ladra-asiente-y-mueve-la-cola.webp",
+    "category": "featured",
+    "description": "Juguete interactivo para perros"
+  },
+  {
+    "id": 4,
+    "name": "Perro Maricon",
+    "price": 19.99,
+    "image": "assets/imagenes/D_NQ_NP_842625-CBT79792609085_102024-O-perro-de-juguete-que-camina-ladra-asiente-y-mueve-la-cola.webp",
+    "category": "new",
+    "description": "Juguete interactivo para perros"
+  },
+  {
+    "id": 5,
+    "name": "Perro Maricon",
+    "price": 19.99,
+    "image": "assets/imagenes/D_NQ_NP_842625-CBT79792609085_102024-O-perro-de-juguete-que-camina-ladra-asiente-y-mueve-la-cola.webp",
+    "category": "bestseller",
+    "description": "Juguete interactivo para perros"
+  },
+  {
+    "id": 6,
+    "name": "Perro Normal",
+    "price": 19.99,
+    "image": "assets/imagenes/D_NQ_NP_842625-CBT79792609085_102024-O-perro-de-juguete-que-camina-ladra-asiente-y-mueve-la-cola.webp",
+    "category": "new",
+    "description": "Juguete interactivo para perros"
+  },
+  {
+    "id": 7,
+    "name": "Perro Normal",
+    "price": 99.99,
+    "image": "assets/imagenes/D_NQ_NP_842625-CBT79792609085_102024-O-perro-de-juguete-que-camina-ladra-asiente-y-mueve-la-cola.webp",
+    "category": "new",
+    "description": "Juguete interactivo para perros"
+  },
+  {
+    "id": 8,
+    "name": "Xbox Series S",
+    "price": 299.99,
+    "image": "https://exitocol.vtexassets.com/arquivos/ids/26979307/CONSOLA-SERIES-S-XBOX-RRS-00004-3002159_a.jpg?v=638768761309500000",
+    "category": "new",
+    "description": "Juguete interactivo para perros"
+  }
+]
