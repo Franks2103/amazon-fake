@@ -1,0 +1,245 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #2e2a3f;
+}
+header {
+    background-color: #4a4a4a;
+    color: #fff;
+    padding: 20px 0;
+}
+header h1 {
+    color: #ec6e30;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 50px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+section h1 {
+    color: #ec6e30;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 30px;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    
+}
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+nav ul li :hover {
+    background-color: #ec6e30;
+}
+header form {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+form input[type="text"] {
+    padding: 10px;
+    width: 300px;
+    border: none;
+    border-radius: 5px 0 0 5px;
+}
+form :hover {
+    background-color: #dfdfdf;
+}
+form :focus {
+    outline: none;
+    background-color: #dfdfdf;
+}
+form button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #ec6e30;
+    color: #fff;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #d65c1e;
+}
+header li a {
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #4a4a4a;
+    border: #d65c1e solid 1px;
+    border-radius: 5px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+section h2 {
+    color: #ec6e30;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.product-list img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.product-item {
+    background-color: transparent;
+    padding: 15px;
+    border: #d65c1e solid 1px;
+    border-radius: 10px;
+    width: 220px;
+    text-align: center;
+    color: white;
+}
+.product-list :hover {
+    transform: rotate(2deg);
+
+}
+.product-item button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background-color: transparent;
+    color: #fff;
+    border: #d65c1e solid 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+.product-item button:hover {
+    background-color: #605454;
+}
+
+footer {
+    background-color: #4a4a4a;
+    color: #fff;
+    text-align: center;
+    padding: 70px 0;
+    margin-top: 40px;
+}
+footer p {
+    margin: 0;
+    
+}
+footer a {
+    color: #ec6e30;
+    text-decoration: none;
+    font-weight: bold;
+}
+.cart-item {
+    background-color: transparent;
+    padding: 15px;
+    border: #d65c1e solid 1px;
+    border-radius: 10px;
+    width: 220px;
+    text-align: center;
+    color: white;
+}
+.cart-item img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.cart-item button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background-color: transparent;
+    color: #fff;
+    border: #d65c1e solid 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+.cart-item button:hover {
+    background-color: #605454;
+}
+.carrito-lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.checkout-item {
+    background-color: transparent;
+    padding: 15px;
+    border: #d65c1e solid 1px;
+    border-radius: 10px;
+    width: 220px;
+    text-align: center;
+    color: white;
+}
+.checkout-item img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.checkout-lista{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.checkoutenlace h2 {
+    color: #ec6e30;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.checkoutenlace p {
+    color: #ec6e30;
+    text-align: center;
+    margin-bottom: 20px;
+}
+.checkoutenlace button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #d65c1e;
+    color: #fff;
+    border: #d65c1e solid 1px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+}
+.checkoutenlace a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.checkoutenlace button:hover {
+    background-color: #605454;
+}
+.checkoutenlace {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.checkout-confirmation{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: #ec6e30;
+}
+select {
+    padding: 10px;
+    width: 200px;
+    border: none;
+    border-radius: 5px;
+}
